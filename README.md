@@ -1,5 +1,7 @@
 # BlackHub
 
+<img width="1655" height="941" alt="Screenshot 2026-12-02 at 00 22 46" src="https://github.com/user-attachments/assets/457c61d1-7bd7-42d3-944f-9d5973edcc1e" />
+
 Local LAN video library with password-protected access.
 
 ## Video service
