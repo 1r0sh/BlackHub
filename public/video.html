@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Video — Blackbox Hub</title><link rel="stylesheet" href="/style.css"></head>
+<body class="youtube-page">
+<header class="yt-header">
+    <a class="yt-logo" href="/" aria-label="Blackbox Hub"><span class="yt-mark">▶</span><span>BLACKBOX <i>HUB</i></span></a>
+  <div class="yt-search"><input id="videoSearch" type="search" placeholder="Search videos" autocomplete="off"><button aria-label="Search">⌕</button></div>
+  <a class="yt-local" href="/">● LOCAL</a>
+</header>
+<div class="yt-layout">
+  <main class="yt-content">
+    <div class="video-locked-stage" aria-hidden="true"></div>
+    <nav class="video-category-bar" id="cats" aria-label="Video categories">
+      <button class="video-category-chip active" data-category="" onclick="loadVideos('',1)">All</button>
+    </nav>
+    <div class="yt-page-head"><div><div class="eyebrow">VIDEO SERVICE</div><h1 id="videoHeading">All Videos</h1></div></div>
+    <div id="vgrid" class="yt-grid"></div>
+  </main>
+</div>
+<div id="videoUnlock" class="video-unlock" hidden>
+  <div class="video-unlock-dialog" role="dialog" aria-modal="true" aria-labelledby="videoUnlockTitle">
+    <div class="video-unlock-kicker">PRIVATE VIDEO</div>
+    <h2 id="videoUnlockTitle">Unlock videos</h2>
+    <p>Enter your password to continue.</p>
+    <div class="video-password-row"><input id="videoPassword" type="password" autocomplete="current-password" placeholder="Password" aria-label="Video password"></div>
+    <div id="videoUnlockError" class="video-unlock-error" aria-live="polite"></div>
+  </div>
+</div>
+<script src="/app.js"></script>
+</body></html>
